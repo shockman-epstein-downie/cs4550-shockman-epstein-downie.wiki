@@ -1,11 +1,13 @@
-Welcome to the cs4550-shockman-epstein-downie wiki!
-
-Team members:
-
-Thomas Shockman -
+# Welcome to the cs4550-shockman-epstein-downie wiki!
 
 
-William Epstein - 
+
+## Team members:
+
+### Thomas Shockman - _add superhero_
 
 
-Cheryl Downie - Senior Computer Science and Communications Studies major, who currently works in IT
+### William Epstein - _add superhero_
+
+
+### Cheryl Downie - _Wolverine_
