@@ -4,7 +4,7 @@
 
 ## Team members:
 
-### Thomas Shockman - _add superhero_
+### Thomas Shockman - _Aquaman_
 
 
 ### William Epstein - _Tony Stark_
