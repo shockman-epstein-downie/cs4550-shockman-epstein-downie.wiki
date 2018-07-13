@@ -1,10 +1,24 @@
 # Thomas' Idea -
 
+## Problem Statement
 
+Sharing music and playlists with friends is great, but there's no one platform to do this. If you want to make a playlist of songs, some of which are only on SoundCloud, some only on Spotify, and some only on YouTube, there's no way to do this. Further, even if a song is on multiple platforms, there's no guarantee that the person you're sending the song to has access to this platform. Websites exist that act as catalogs of music that allow users to make their own lists irregardless of availability (Discogs, RateYourMusic) but don't integrate with streaming. Another problem with music streaming is that it does not adequately financially support independent and smaller artists. A platform for aggregating streaming music from various platform and allowing libraries and playlists across platforms and with integrations for directly supporting musicians would be welcome.
+
+## Target Audience
+
+The target audience is fans of music and musicians themselves looking for better ways to share music, to support musicians, and to have access to a broad variety of music. 
+
+## Solution Proposal
+
+The application would serve as a place for users to manage their music libraries in the cloud. They could search and add releases to their library and create playlists of individual tracks. They would be able to add songs from various streaming platforms and artists would have pages where there would be links to direct ways to support the artists (Bandcamp stores, merch, PayPal accounts). Ideas for special classes of users include musicians and record labels.
+
+## Data Sources
+
+A number of streaming platforms expose API's, including Youtube, Spotify, Apple Music, and Soundcloud, at least two of which we could integrate. In addition, Discogs' catalog of music is exposed by API and could be a way to add even tracks that are not on streaming platforms.
 
 # William's Idea -
 
-## Problem Statemet
+## Problem Statement
 Making plans with a large group can be infuriating. Each member of the group has a different schedule, communication between multiple people is a nightmare, and keeping the details of the plan readily available over text, Facebook Messenger, or most other messaging platforms is nigh-on impossible. From game nights, to movie outings, to neighborhood barbecues, groups need an application that allows for the exchange of schedules and documents, as well as providing an easy way to organize the details of whatever plan is being made.  
 
 ## Target Audience
