@@ -1,0 +1,3 @@
+We have chosen to work on the Designs 'R' Us project and will be building a marketplace for designers and clients to connect. In addition, we will allow recruiters to make accounts and follow designers. Admins will be able to make blog posts which will show up on the home page. Designers can make listings for their services and clients can make work requests. Any user can comment on listings, work requests, and blog posts.
+
+Please see the UML class diagram here: https://github.com/shockman-epstein-downie/cs4550-shockman-epstein-downie/blob/master/design/Designs%20R%20Us.pdf
